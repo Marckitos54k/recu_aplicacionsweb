@@ -1,0 +1,80 @@
+.titulo1 {
+    color: white;
+    background-color: rgb(5, 5, 78);
+}
+
+.foto { 
+display: flex;
+width: 1240px;
+background-color: rgb(110, 161, 242);
+height: 400px;
+
+}
+
+.menu {
+color:rgb(255, 255, 255);
+text-align: right   ;
+background-color: rgb(5, 5, 78);
+}
+
+.parrafo1 {
+    text-align: center;
+}
+
+.nuestroscursos {
+    text-align: center;
+}
+
+.cursos {
+   display: flex;
+   justify-content: center;
+}
+
+.HTML {
+    color: rgb(14, 14, 108);
+}
+
+.cursos1 {
+    background-color: rgb(141, 158, 255);
+}
+
+.horario{
+    text-align: center;
+}
+
+.tabla {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: rgb(27, 78, 232);
+    
+}
+
+.titulo3 {
+    text-align: center;
+}
+
+.form {
+    text-align: center;
+    background-color: rgb(181, 181, 180);
+}
+
+.nombrecorreo {
+    display: flex;
+    justify-content: center;
+}
+
+.formpt2 {
+    width: 990px;
+}
+
+.formpt3 {
+    width: 940px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: rgb(22, 22, 122);
+}
